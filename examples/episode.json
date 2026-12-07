@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "characters": {
+    "inventor": {"locked_traits": {"glasses": "round silver", "hair": "short black"}},
+    "courier": {"locked_traits": {"bag": "red canvas"}}
+  },
+  "runtime_seconds": {"min": 30, "max": 60},
+  "scenes": [
+    {"id": "arrival", "duration_seconds": 18, "cast": [
+      {"character_id": "inventor", "observed_traits": {"glasses": "round silver", "hair": "short black"}}
+    ]},
+    {"id": "delivery", "duration_seconds": 22, "cast": [
+      {"character_id": "inventor", "observed_traits": {"glasses": "round silver", "hair": "short black"}},
+      {"character_id": "courier", "observed_traits": {"bag": "red canvas"}}
+    ]}
+  ]
+}
